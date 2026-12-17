@@ -1,0 +1,16 @@
+{
+  "title": "Purity for Near-Ring Modules (Pandey & Pandey 2026, Problem 11.9)",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports) formalization and independent Python verification of Open Problem 11.9 (Purity for Near-Ring Modules) from:",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}
